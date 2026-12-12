@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Bilanz – Tipp-Kompass</title>
+<meta name="description" content="Die komplette Bilanz aller Tipp-Kompass-Wetten seit dem 12.12.2026: Kapitalverlauf, Gewinn und Verlust in Franken und Prozent, jede Wette einzeln.">
+<meta name="theme-color" content="#0a3527">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-seite="bilanz">
+<header class="top">
+  <div class="top-in">
+    <a class="logo" href="./" aria-label="Tipp-Kompass Startseite">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="18" fill="none" stroke="#ffd400" stroke-width="3"/><path d="M20 6 L25 20 L20 34 L15 20 Z" fill="#ffd400"/><path d="M20 20 L25 20 L20 34 L15 20 Z" fill="#fff" opacity=".9"/><circle cx="20" cy="20" r="2.4" fill="#0a3527"/></svg>
+      <b>Tipp-<span>Kompass</span></b>
+    </a>
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="./#tipps-sec">Tipps</a>
+      <a href="./#so-gehts">So funktioniert's</a>
+      <a class="cta" href="bilanz.html" aria-current="page">Bilanz</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="sec-h"><h2>Unsere Bilanz</h2><span class="meta" id="stand"></span></div>
+  <p class="note">Jede Wette wird mit <strong>Fr. 20.–</strong> gerechnet: Einzelwetten und Kombis. Gestartet wurde am <strong>12.12.2026</strong> mit einem Kapital von <strong>Fr. 1000.–</strong>. Gewinne sind grün, Verluste rot. Es wird nichts gelöscht.</p>
+  <div class="kpis" id="kpis"></div>
+
+  <section class="card chart-card">
+    <h3>Kapitalverlauf</h3>
+    <p class="cap">Jeder Punkt ist eine ausgewertete Wette. Die gestrichelte Linie ist das Startkapital von Fr. 1000.–.</p>
+    <svg id="chart" role="img" aria-label="Kapitalverlauf seit dem Start"></svg>
+  </section>
+
+  <section class="card" style="margin-top:16px">
+    <div class="card-h"><h3>Nach Wettart</h3></div>
+    <div class="tbl"><table class="types" id="types"></table></div>
+  </section>
+
+  <div class="filters" role="group" aria-label="Wetten filtern">
+    <button class="chip" data-f="alle" aria-pressed="true">Alle</button>
+    <button class="chip" data-f="einzel" aria-pressed="false">Einzelwetten</button>
+    <button class="chip" data-f="kombi" aria-pressed="false">Kombis</button>
+    <button class="chip" data-f="gewonnen" aria-pressed="false">Gewonnen</button>
+    <button class="chip" data-f="verloren" aria-pressed="false">Verloren</button>
+    <button class="chip" data-f="offen" aria-pressed="false">Offen</button>
+  </div>
+  <div id="bets"></div>
+</main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div class="age" aria-label="Ab 18 Jahren">18+</div>
+    <div>
+      <p>Die Bilanz zeigt, wie sich Fr. 20.– pro Wette zu den angegebenen Quoten entwickelt hätten. Vergangene Ergebnisse sind keine Garantie für die Zukunft.</p>
+      <p>Wetten nur ab 18 Jahren und nur bei in der Schweiz bewilligten Anbietern. Hilfe bei Spielsucht: <a href="https://www.sos-spielsucht.ch" rel="noopener">sos-spielsucht.ch</a> · Gratis-Hotline 0800 040 080.</p>
+    </div>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

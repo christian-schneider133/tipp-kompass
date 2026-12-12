@@ -1,0 +1,328 @@
+{
+ "startkapital": 1000,
+ "einsatz": 20.0,
+ "start": "2026-12-12",
+ "runden": [
+  {
+   "nr": 1,
+   "stand": "2026-12-11",
+   "veroeffentlicht": "2026-12-12T09:30:00Z",
+   "wetten": 9
+  }
+ ],
+ "wetten": [
+  {
+   "nr": "R1-1",
+   "runde": 1,
+   "art": "top",
+   "titel": "Málaga CF – FC Barcelona: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.2,
+   "legs": [
+    {
+     "id": "LL-4",
+     "liga": "La Liga",
+     "anstoss": "2026-12-12T17:30:00Z",
+     "heim": "Málaga CF",
+     "gast": "FC Barcelona",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.2,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-12T17:30:00Z"
+  },
+  {
+   "nr": "R1-2",
+   "runde": 1,
+   "art": "top",
+   "titel": "AS Monaco – Lincoln Red Imps: Monaco gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.14,
+   "legs": [
+    {
+     "id": "ECL-4",
+     "liga": "Conference League",
+     "anstoss": "2026-12-17T20:00:00Z",
+     "heim": "AS Monaco",
+     "gast": "Lincoln Red Imps",
+     "tipp": "Monaco gewinnt",
+     "markt": "p1",
+     "quote": 1.14,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-17T20:00:00Z"
+  },
+  {
+   "nr": "R1-3",
+   "runde": 1,
+   "art": "top",
+   "titel": "Real Madrid – CA Osasuna: Real Madrid gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.12,
+   "legs": [
+    {
+     "id": "LL-9",
+     "liga": "La Liga",
+     "anstoss": "2026-12-13T20:00:00Z",
+     "heim": "Real Madrid",
+     "gast": "CA Osasuna",
+     "tipp": "Real Madrid gewinnt",
+     "markt": "p1",
+     "quote": 1.12,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-13T20:00:00Z"
+  },
+  {
+   "nr": "R1-4",
+   "runde": 1,
+   "art": "top",
+   "titel": "Espanyol Barcelona – RC Celta: Unter 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.7,
+   "legs": [
+    {
+     "id": "LL-10",
+     "liga": "La Liga",
+     "anstoss": "2026-12-14T20:00:00Z",
+     "heim": "Espanyol Barcelona",
+     "gast": "RC Celta",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 1.7,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-14T20:00:00Z"
+  },
+  {
+   "nr": "R1-5",
+   "runde": 1,
+   "art": "top",
+   "titel": "FC Nordsjælland – KuPS Kuopio: Nordsjælland gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.31,
+   "legs": [
+    {
+     "id": "ECL-15",
+     "liga": "Conference League",
+     "anstoss": "2026-12-17T20:00:00Z",
+     "heim": "FC Nordsjælland",
+     "gast": "KuPS Kuopio",
+     "tipp": "Nordsjælland gewinnt",
+     "markt": "p1",
+     "quote": 1.31,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-17T20:00:00Z"
+  },
+  {
+   "nr": "R1-6",
+   "runde": 1,
+   "art": "value",
+   "titel": "Paris Saint-Germain – Paris FC: Unter 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 2.63,
+   "legs": [
+    {
+     "id": "L1-2",
+     "liga": "Ligue 1",
+     "anstoss": "2026-12-12T16:15:00Z",
+     "heim": "Paris Saint-Germain",
+     "gast": "Paris FC",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.63,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-12T16:15:00Z"
+  },
+  {
+   "nr": "R1-7",
+   "runde": 1,
+   "art": "value",
+   "titel": "Como 1907 – Bologna FC: Unter 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 2.0,
+   "legs": [
+    {
+     "id": "SA-4",
+     "liga": "Serie A",
+     "anstoss": "2026-12-12T19:45:00Z",
+     "heim": "Como 1907",
+     "gast": "Bologna FC",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.0,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-12T19:45:00Z"
+  },
+  {
+   "nr": "R1-8",
+   "runde": 1,
+   "art": "kombi_top",
+   "titel": "Top-Kombi (5 Tipps)",
+   "einsatz": 20.0,
+   "quote": 3.41,
+   "legs": [
+    {
+     "id": "LL-4",
+     "liga": "La Liga",
+     "anstoss": "2026-12-12T17:30:00Z",
+     "heim": "Málaga CF",
+     "gast": "FC Barcelona",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.2,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "ECL-4",
+     "liga": "Conference League",
+     "anstoss": "2026-12-17T20:00:00Z",
+     "heim": "AS Monaco",
+     "gast": "Lincoln Red Imps",
+     "tipp": "Monaco gewinnt",
+     "markt": "p1",
+     "quote": 1.14,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "LL-9",
+     "liga": "La Liga",
+     "anstoss": "2026-12-13T20:00:00Z",
+     "heim": "Real Madrid",
+     "gast": "CA Osasuna",
+     "tipp": "Real Madrid gewinnt",
+     "markt": "p1",
+     "quote": 1.12,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "LL-10",
+     "liga": "La Liga",
+     "anstoss": "2026-12-14T20:00:00Z",
+     "heim": "Espanyol Barcelona",
+     "gast": "RC Celta",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 1.7,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "ECL-15",
+     "liga": "Conference League",
+     "anstoss": "2026-12-17T20:00:00Z",
+     "heim": "FC Nordsjælland",
+     "gast": "KuPS Kuopio",
+     "tipp": "Nordsjælland gewinnt",
+     "markt": "p1",
+     "quote": 1.31,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-17T20:00:00Z"
+  },
+  {
+   "nr": "R1-9",
+   "runde": 1,
+   "art": "kombi_value",
+   "titel": "Value-Kombi (3 Tipps)",
+   "einsatz": 20.0,
+   "quote": 10.47,
+   "legs": [
+    {
+     "id": "L1-2",
+     "liga": "Ligue 1",
+     "anstoss": "2026-12-12T16:15:00Z",
+     "heim": "Paris Saint-Germain",
+     "gast": "Paris FC",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.63,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "SA-4",
+     "liga": "Serie A",
+     "anstoss": "2026-12-12T19:45:00Z",
+     "heim": "Como 1907",
+     "gast": "Bologna FC",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.0,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "LL-8",
+     "liga": "La Liga",
+     "anstoss": "2026-12-13T17:30:00Z",
+     "heim": "Real Sociedad San Sebastian",
+     "gast": "Getafe CF",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 1.99,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-13T17:30:00Z"
+  }
+ ],
+ "aktualisiert": "2026-12-12T09:30:00Z"
+}

@@ -1,0 +1,313 @@
+{
+ "runde": 1,
+ "stand": "2026-12-11",
+ "veroeffentlicht": "2026-12-12T09:30:00Z",
+ "top5": [
+  {
+   "id": "LL-4",
+   "liga": "La Liga",
+   "anstoss": "2026-12-12T17:30:00Z",
+   "heim": "Málaga CF",
+   "gast": "FC Barcelona",
+   "tipp": "Über 2,5 Tore",
+   "markt": "o25",
+   "p": 90,
+   "quote": 1.2,
+   "quote_art": "markt",
+   "text": "Málaga (20.) empfängt Barcelona (1.). Form: Málaga NNNNN, Barcelona SSSSS (neuestes Spiel zuerst). Das Modell erwartet 1,07 zu 4,29 Tore und sieht 4 % Heimsieg, 7 % Remis, 89 % Auswärtssieg. Barça ohne Yamal (Oberschenkel), Pedri (Leiste) und de Jong (Wade); Koundé und Cancelo fraglich.",
+   "gruende": [
+    "Barça ohne Yamal (Oberschenkel), Pedri (Leiste) und de Jong (Wade); Koundé und Cancelo fraglich.",
+    "Málaga: 0-3-4 zu Hause, 1,3 Tore pro Spiel",
+    "Barcelona: 7-0-0 auswärts, 29:7 Tore"
+   ],
+   "sterne": 4
+  },
+  {
+   "id": "ECL-4",
+   "liga": "Conference League",
+   "anstoss": "2026-12-17T20:00:00Z",
+   "heim": "AS Monaco",
+   "gast": "Lincoln Red Imps",
+   "tipp": "Monaco gewinnt",
+   "markt": "p1",
+   "p": 88,
+   "quote": 1.14,
+   "quote_art": "modell",
+   "text": "Monaco (1.) empfängt Lincoln Red Imps (34.). Form: Monaco USSSU, Lincoln Red Imps NNSNN (neuestes Spiel zuerst). Das Modell erwartet 3,38 zu 0,63 Tore und sieht 88 % Heimsieg, 9 % Remis, 4 % Auswärtssieg.",
+   "gruende": [
+    "Monaco: 2-0-0 ECL-Heimbilanz, 2,5 Tore pro Spiel",
+    "Lincoln Red Imps: 0-0-2 ECL-Auswärtsbilanz, 2:4 Tore",
+    "Form der letzten 5: Monaco 11 Punkte, Lincoln Red Imps 3 Punkte"
+   ],
+   "sterne": 4
+  },
+  {
+   "id": "LL-9",
+   "liga": "La Liga",
+   "anstoss": "2026-12-13T20:00:00Z",
+   "heim": "Real Madrid",
+   "gast": "CA Osasuna",
+   "tipp": "Real Madrid gewinnt",
+   "markt": "p1",
+   "p": 84,
+   "quote": 1.12,
+   "quote_art": "markt",
+   "text": "Real Madrid (2.) empfängt Osasuna (11.). Form: Real Madrid SUSNS, Osasuna SUSUN (neuestes Spiel zuerst). Das Modell erwartet 3,23 zu 0,76 Tore und sieht 84 % Heimsieg, 10 % Remis, 5 % Auswärtssieg. Tchouaméni gesperrt (Rot), Rodrygo und Konaté verletzt; Mbappé, Valverde und Rüdiger fraglich.",
+   "gruende": [
+    "Tchouaméni gesperrt (Rot), Rodrygo und Konaté verletzt; Mbappé, Valverde und Rüdiger fraglich.",
+    "Real Madrid: 6-0-1 zu Hause, 2,9 Tore pro Spiel",
+    "Osasuna: 1-1-5 auswärts, 8:20 Tore"
+   ],
+   "sterne": 3
+  },
+  {
+   "id": "LL-10",
+   "liga": "La Liga",
+   "anstoss": "2026-12-14T20:00:00Z",
+   "heim": "Espanyol Barcelona",
+   "gast": "RC Celta",
+   "tipp": "Unter 2,5 Tore",
+   "markt": "u25",
+   "p": 80,
+   "quote": 1.7,
+   "quote_art": "markt",
+   "text": "Espanyol Barcelona (14.) empfängt Celta (16.). Form: Espanyol Barcelona UUSUS, Celta UNNNN (neuestes Spiel zuerst). Das Modell erwartet 0,87 zu 0,67 Tore und sieht 37 % Heimsieg, 37 % Remis, 26 % Auswärtssieg.",
+   "gruende": [
+    "Espanyol Barcelona: 1-3-3 zu Hause, 0,9 Tore pro Spiel",
+    "Celta: 0-4-3 auswärts, 3:10 Tore",
+    "Modell erwartet 1,5 Tore (xG 0,87 : 0,67), Ligaschnitt 3,05"
+   ],
+   "sterne": 4
+  },
+  {
+   "id": "ECL-15",
+   "liga": "Conference League",
+   "anstoss": "2026-12-17T20:00:00Z",
+   "heim": "FC Nordsjælland",
+   "gast": "KuPS Kuopio",
+   "tipp": "Nordsjælland gewinnt",
+   "markt": "p1",
+   "p": 76,
+   "quote": 1.31,
+   "quote_art": "modell",
+   "text": "Nordsjælland (13.) empfängt KuPS Kuopio (36.). Form: Nordsjælland SSNUU, KuPS Kuopio NNUNN (neuestes Spiel zuerst). Das Modell erwartet 2,53 zu 0,72 Tore und sieht 76 % Heimsieg, 16 % Remis, 8 % Auswärtssieg.",
+   "gruende": [
+    "Nordsjælland: 1-1-0 ECL-Heimbilanz, 2,5 Tore pro Spiel",
+    "KuPS Kuopio: 0-0-2 ECL-Auswärtsbilanz, 0:6 Tore",
+    "Form der letzten 5: Nordsjælland 8 Punkte, KuPS Kuopio 1 Punkte"
+   ],
+   "sterne": 3
+  }
+ ],
+ "value": [
+  {
+   "id": "L1-2",
+   "liga": "Ligue 1",
+   "anstoss": "2026-12-12T16:15:00Z",
+   "heim": "Paris Saint-Germain",
+   "gast": "Paris FC",
+   "tipp": "Unter 2,5 Tore",
+   "markt": "u25",
+   "p": 59,
+   "quote": 2.63,
+   "quote_art": "markt",
+   "text": "Paris Saint-Germain (1.) empfängt Paris (3.). Form: Paris Saint-Germain USSUS, Paris UNSSS (neuestes Spiel zuerst). Das Modell erwartet 1,66 zu 0,69 Tore und sieht 60 % Heimsieg, 25 % Remis, 15 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
+   "gruende": [
+    "Paris Saint-Germain: 4-0-1 zu Hause, 1,8 Tore pro Spiel",
+    "Paris: 2-1-3 auswärts, 5:6 Tore",
+    "Modell erwartet 2,4 Tore (xG 1,66 : 0,69), Ligaschnitt 2,96"
+   ],
+   "sterne": 2,
+   "warum": "Modell 59 % für «Unter 2,5 Tore», die Quote 2,63 unterstellt nur rund 38 %. Paris Saint-Germain ist zu Hause 4-0-1."
+  },
+  {
+   "id": "SA-4",
+   "liga": "Serie A",
+   "anstoss": "2026-12-12T19:45:00Z",
+   "heim": "Como 1907",
+   "gast": "Bologna FC",
+   "tipp": "Unter 2,5 Tore",
+   "markt": "u25",
+   "p": 74,
+   "quote": 2.0,
+   "quote_art": "markt",
+   "text": "Como (5.) empfängt Bologna (8.). Form: Como UNSSS, Bologna SUUSS (neuestes Spiel zuerst). Das Modell erwartet 1,24 zu 0,56 Tore und sieht 52 % Heimsieg, 32 % Remis, 16 % Auswärtssieg.",
+   "gruende": [
+    "Como: 5-1-0 zu Hause, 1,7 Tore pro Spiel",
+    "Bologna: 4-1-2 auswärts, 10:6 Tore",
+    "Modell erwartet 1,8 Tore (xG 1,24 : 0,56), Ligaschnitt 3,09"
+   ],
+   "sterne": 3,
+   "warum": "Modell 74 % für «Unter 2,5 Tore», die Quote 2,00 unterstellt nur rund 50 %. Como ist zu Hause 5-1-0."
+  }
+ ],
+ "kombi_top": {
+  "titel": "Top-Kombi",
+  "text": "Die 5 Top-Tipps in einem Schein. Tiefe Einzelquoten, zusammen eine ordentliche Gesamtquote.",
+  "quote": 3.41,
+  "p": 40,
+  "legs": [
+   {
+    "id": "LL-4",
+    "liga": "La Liga",
+    "anstoss": "2026-12-12T17:30:00Z",
+    "heim": "Málaga CF",
+    "gast": "FC Barcelona",
+    "tipp": "Über 2,5 Tore",
+    "markt": "o25",
+    "p": 90,
+    "quote": 1.2,
+    "quote_art": "markt",
+    "text": "Málaga (20.) empfängt Barcelona (1.). Form: Málaga NNNNN, Barcelona SSSSS (neuestes Spiel zuerst). Das Modell erwartet 1,07 zu 4,29 Tore und sieht 4 % Heimsieg, 7 % Remis, 89 % Auswärtssieg. Barça ohne Yamal (Oberschenkel), Pedri (Leiste) und de Jong (Wade); Koundé und Cancelo fraglich.",
+    "gruende": [
+     "Barça ohne Yamal (Oberschenkel), Pedri (Leiste) und de Jong (Wade); Koundé und Cancelo fraglich.",
+     "Málaga: 0-3-4 zu Hause, 1,3 Tore pro Spiel",
+     "Barcelona: 7-0-0 auswärts, 29:7 Tore"
+    ],
+    "sterne": 4
+   },
+   {
+    "id": "ECL-4",
+    "liga": "Conference League",
+    "anstoss": "2026-12-17T20:00:00Z",
+    "heim": "AS Monaco",
+    "gast": "Lincoln Red Imps",
+    "tipp": "Monaco gewinnt",
+    "markt": "p1",
+    "p": 88,
+    "quote": 1.14,
+    "quote_art": "modell",
+    "text": "Monaco (1.) empfängt Lincoln Red Imps (34.). Form: Monaco USSSU, Lincoln Red Imps NNSNN (neuestes Spiel zuerst). Das Modell erwartet 3,38 zu 0,63 Tore und sieht 88 % Heimsieg, 9 % Remis, 4 % Auswärtssieg.",
+    "gruende": [
+     "Monaco: 2-0-0 ECL-Heimbilanz, 2,5 Tore pro Spiel",
+     "Lincoln Red Imps: 0-0-2 ECL-Auswärtsbilanz, 2:4 Tore",
+     "Form der letzten 5: Monaco 11 Punkte, Lincoln Red Imps 3 Punkte"
+    ],
+    "sterne": 4
+   },
+   {
+    "id": "LL-9",
+    "liga": "La Liga",
+    "anstoss": "2026-12-13T20:00:00Z",
+    "heim": "Real Madrid",
+    "gast": "CA Osasuna",
+    "tipp": "Real Madrid gewinnt",
+    "markt": "p1",
+    "p": 84,
+    "quote": 1.12,
+    "quote_art": "markt",
+    "text": "Real Madrid (2.) empfängt Osasuna (11.). Form: Real Madrid SUSNS, Osasuna SUSUN (neuestes Spiel zuerst). Das Modell erwartet 3,23 zu 0,76 Tore und sieht 84 % Heimsieg, 10 % Remis, 5 % Auswärtssieg. Tchouaméni gesperrt (Rot), Rodrygo und Konaté verletzt; Mbappé, Valverde und Rüdiger fraglich.",
+    "gruende": [
+     "Tchouaméni gesperrt (Rot), Rodrygo und Konaté verletzt; Mbappé, Valverde und Rüdiger fraglich.",
+     "Real Madrid: 6-0-1 zu Hause, 2,9 Tore pro Spiel",
+     "Osasuna: 1-1-5 auswärts, 8:20 Tore"
+    ],
+    "sterne": 3
+   },
+   {
+    "id": "LL-10",
+    "liga": "La Liga",
+    "anstoss": "2026-12-14T20:00:00Z",
+    "heim": "Espanyol Barcelona",
+    "gast": "RC Celta",
+    "tipp": "Unter 2,5 Tore",
+    "markt": "u25",
+    "p": 80,
+    "quote": 1.7,
+    "quote_art": "markt",
+    "text": "Espanyol Barcelona (14.) empfängt Celta (16.). Form: Espanyol Barcelona UUSUS, Celta UNNNN (neuestes Spiel zuerst). Das Modell erwartet 0,87 zu 0,67 Tore und sieht 37 % Heimsieg, 37 % Remis, 26 % Auswärtssieg.",
+    "gruende": [
+     "Espanyol Barcelona: 1-3-3 zu Hause, 0,9 Tore pro Spiel",
+     "Celta: 0-4-3 auswärts, 3:10 Tore",
+     "Modell erwartet 1,5 Tore (xG 0,87 : 0,67), Ligaschnitt 3,05"
+    ],
+    "sterne": 4
+   },
+   {
+    "id": "ECL-15",
+    "liga": "Conference League",
+    "anstoss": "2026-12-17T20:00:00Z",
+    "heim": "FC Nordsjælland",
+    "gast": "KuPS Kuopio",
+    "tipp": "Nordsjælland gewinnt",
+    "markt": "p1",
+    "p": 76,
+    "quote": 1.31,
+    "quote_art": "modell",
+    "text": "Nordsjælland (13.) empfängt KuPS Kuopio (36.). Form: Nordsjælland SSNUU, KuPS Kuopio NNUNN (neuestes Spiel zuerst). Das Modell erwartet 2,53 zu 0,72 Tore und sieht 76 % Heimsieg, 16 % Remis, 8 % Auswärtssieg.",
+    "gruende": [
+     "Nordsjælland: 1-1-0 ECL-Heimbilanz, 2,5 Tore pro Spiel",
+     "KuPS Kuopio: 0-0-2 ECL-Auswärtsbilanz, 0:6 Tore",
+     "Form der letzten 5: Nordsjælland 8 Punkte, KuPS Kuopio 1 Punkte"
+    ],
+    "sterne": 3
+   }
+  ]
+ },
+ "kombi_value": {
+  "titel": "Value-Kombi",
+  "text": "Value-Tipps in einem Schein. Deutlich höhere Quote, aber auch deutlich mehr Risiko als die Top-Kombi.",
+  "quote": 10.47,
+  "p": 31,
+  "legs": [
+   {
+    "id": "L1-2",
+    "liga": "Ligue 1",
+    "anstoss": "2026-12-12T16:15:00Z",
+    "heim": "Paris Saint-Germain",
+    "gast": "Paris FC",
+    "tipp": "Unter 2,5 Tore",
+    "markt": "u25",
+    "p": 59,
+    "quote": 2.63,
+    "quote_art": "markt",
+    "text": "Paris Saint-Germain (1.) empfängt Paris (3.). Form: Paris Saint-Germain USSUS, Paris UNSSS (neuestes Spiel zuerst). Das Modell erwartet 1,66 zu 0,69 Tore und sieht 60 % Heimsieg, 25 % Remis, 15 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
+    "gruende": [
+     "Paris Saint-Germain: 4-0-1 zu Hause, 1,8 Tore pro Spiel",
+     "Paris: 2-1-3 auswärts, 5:6 Tore",
+     "Modell erwartet 2,4 Tore (xG 1,66 : 0,69), Ligaschnitt 2,96"
+    ],
+    "sterne": 2
+   },
+   {
+    "id": "SA-4",
+    "liga": "Serie A",
+    "anstoss": "2026-12-12T19:45:00Z",
+    "heim": "Como 1907",
+    "gast": "Bologna FC",
+    "tipp": "Unter 2,5 Tore",
+    "markt": "u25",
+    "p": 74,
+    "quote": 2.0,
+    "quote_art": "markt",
+    "text": "Como (5.) empfängt Bologna (8.). Form: Como UNSSS, Bologna SUUSS (neuestes Spiel zuerst). Das Modell erwartet 1,24 zu 0,56 Tore und sieht 52 % Heimsieg, 32 % Remis, 16 % Auswärtssieg.",
+    "gruende": [
+     "Como: 5-1-0 zu Hause, 1,7 Tore pro Spiel",
+     "Bologna: 4-1-2 auswärts, 10:6 Tore",
+     "Modell erwartet 1,8 Tore (xG 1,24 : 0,56), Ligaschnitt 3,09"
+    ],
+    "sterne": 3
+   },
+   {
+    "id": "LL-8",
+    "liga": "La Liga",
+    "anstoss": "2026-12-13T17:30:00Z",
+    "heim": "Real Sociedad San Sebastian",
+    "gast": "Getafe CF",
+    "tipp": "Unter 2,5 Tore",
+    "markt": "u25",
+    "p": 72,
+    "quote": 1.99,
+    "quote_art": "markt",
+    "text": "Real Sociedad San Sebastian (7.) empfängt Getafe (17.). Form: Real Sociedad San Sebastian SNNNN, Getafe SNUNN (neuestes Spiel zuerst). Das Modell erwartet 1,42 zu 0,45 Tore und sieht 60 % Heimsieg, 28 % Remis, 11 % Auswärtssieg.",
+    "gruende": [
+     "Real Sociedad San Sebastian: 4-1-3 zu Hause, 1,2 Tore pro Spiel",
+     "Getafe: 0-1-6 auswärts, 0:14 Tore",
+     "Modell erwartet 1,9 Tore (xG 1,42 : 0,45), Ligaschnitt 3,05"
+    ],
+    "sterne": 3
+   }
+  ]
+ },
+ "hinweis": "Barcelona muss bei Málaga auf Yamal, Pedri und de Jong verzichten, Real Madrid fehlt der gesperrte Tchouaméni (Mbappé fraglich). Inter spielt ohne Çalhanoğlu und Bastoni, Juventus ohne Yıldız und Locatelli; beim FC Basel sind vor dem Spiel in Sion keine Ausfälle gemeldet."
+}
