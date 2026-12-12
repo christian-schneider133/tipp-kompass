@@ -29,13 +29,14 @@
      "markt": "o25",
      "quote": 1.2,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "0:6"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-12T17:30:00Z"
+   "status": "gewonnen",
+   "gewinn": 4.0,
+   "letzter_anstoss": "2026-12-12T17:30:00Z",
+   "ausgewertet_am": "2026-12-12T22:39:29Z"
   },
   {
    "nr": "R1-2",
@@ -159,13 +160,14 @@
      "markt": "u25",
      "quote": 2.63,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "2:0"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-12T16:15:00Z"
+   "status": "gewonnen",
+   "gewinn": 32.6,
+   "letzter_anstoss": "2026-12-12T16:15:00Z",
+   "ausgewertet_am": "2026-12-12T22:39:29Z"
   },
   {
    "nr": "R1-7",
@@ -185,13 +187,14 @@
      "markt": "u25",
      "quote": 2.0,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "verloren",
+     "resultat": "2:1"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-12T19:45:00Z"
+   "status": "verloren",
+   "gewinn": -20.0,
+   "letzter_anstoss": "2026-12-12T19:45:00Z",
+   "ausgewertet_am": "2026-12-12T22:39:29Z"
   },
   {
    "nr": "R1-8",
@@ -211,8 +214,8 @@
      "markt": "o25",
      "quote": 1.2,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "0:6"
     },
     {
      "id": "ECL-4",
@@ -289,8 +292,8 @@
      "markt": "u25",
      "quote": 2.63,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "2:0"
     },
     {
      "id": "SA-4",
@@ -302,8 +305,8 @@
      "markt": "u25",
      "quote": 2.0,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "verloren",
+     "resultat": "2:1"
     },
     {
      "id": "LL-8",
@@ -319,10 +322,11 @@
      "resultat": null
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-13T17:30:00Z"
+   "status": "verloren",
+   "gewinn": -20.0,
+   "letzter_anstoss": "2026-12-13T17:30:00Z",
+   "ausgewertet_am": "2026-12-12T22:39:29Z"
   }
  ],
- "aktualisiert": "2026-12-12T08:37:06Z"
+ "aktualisiert": "2026-12-12T22:39:29Z"
 }
