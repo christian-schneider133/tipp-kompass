@@ -109,13 +109,14 @@
      "markt": "u25",
      "quote": 1.7,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "1:1"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-14T20:00:00Z"
+   "status": "gewonnen",
+   "gewinn": 14.0,
+   "letzter_anstoss": "2026-12-14T20:00:00Z",
+   "ausgewertet_am": "2026-12-14T22:38:34Z"
   },
   {
    "nr": "R1-5",
@@ -254,8 +255,8 @@
      "markt": "u25",
      "quote": 1.7,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "1:1"
     },
     {
      "id": "ECL-15",
@@ -329,5 +330,5 @@
    "ausgewertet_am": "2026-12-12T22:39:29Z"
   }
  ],
- "aktualisiert": "2026-12-13T22:38:29Z"
+ "aktualisiert": "2026-12-14T22:38:34Z"
 }
