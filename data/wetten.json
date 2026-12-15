@@ -44,7 +44,7 @@
    "art": "top",
    "titel": "AS Monaco – Lincoln Red Imps: Monaco gewinnt",
    "einsatz": 20.0,
-   "quote": 1.14,
+   "quote": 1.03,
    "legs": [
     {
      "id": "ECL-4",
@@ -54,8 +54,8 @@
      "gast": "Lincoln Red Imps",
      "tipp": "Monaco gewinnt",
      "markt": "p1",
-     "quote": 1.14,
-     "quote_art": "modell",
+     "quote": 1.03,
+     "quote_art": "markt",
      "status": "offen",
      "resultat": null
     }
@@ -124,7 +124,7 @@
    "art": "top",
    "titel": "FC Nordsjælland – KuPS Kuopio: Nordsjælland gewinnt",
    "einsatz": 20.0,
-   "quote": 1.31,
+   "quote": 1.15,
    "legs": [
     {
      "id": "ECL-15",
@@ -134,8 +134,8 @@
      "gast": "KuPS Kuopio",
      "tipp": "Nordsjælland gewinnt",
      "markt": "p1",
-     "quote": 1.31,
-     "quote_art": "modell",
+     "quote": 1.15,
+     "quote_art": "markt",
      "status": "offen",
      "resultat": null
     }
@@ -204,7 +204,7 @@
    "art": "kombi_top",
    "titel": "Top-Kombi (5 Tipps)",
    "einsatz": 20.0,
-   "quote": 3.41,
+   "quote": 2.71,
    "legs": [
     {
      "id": "LL-4",
@@ -227,8 +227,8 @@
      "gast": "Lincoln Red Imps",
      "tipp": "Monaco gewinnt",
      "markt": "p1",
-     "quote": 1.14,
-     "quote_art": "modell",
+     "quote": 1.03,
+     "quote_art": "markt",
      "status": "offen",
      "resultat": null
     },
@@ -266,8 +266,8 @@
      "gast": "KuPS Kuopio",
      "tipp": "Nordsjælland gewinnt",
      "markt": "p1",
-     "quote": 1.31,
-     "quote_art": "modell",
+     "quote": 1.15,
+     "quote_art": "markt",
      "status": "offen",
      "resultat": null
     }
@@ -330,5 +330,5 @@
    "ausgewertet_am": "2026-12-12T22:39:29Z"
   }
  ],
- "aktualisiert": "2026-12-14T22:38:34Z"
+ "aktualisiert": "2026-12-15T22:39:24Z"
 }
