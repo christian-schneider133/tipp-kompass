@@ -408,13 +408,14 @@
      "markt": "o25",
      "quote": 1.43,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "1:5"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-18T19:45:00Z"
+   "status": "gewonnen",
+   "gewinn": 8.6,
+   "letzter_anstoss": "2026-12-18T19:45:00Z",
+   "ausgewertet_am": "2026-12-18T22:38:30Z"
   },
   {
    "nr": "R2-4",
@@ -434,13 +435,14 @@
      "markt": "p1",
      "quote": 1.32,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "2:0"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-18T19:30:00Z"
+   "status": "gewonnen",
+   "gewinn": 6.4,
+   "letzter_anstoss": "2026-12-18T19:30:00Z",
+   "ausgewertet_am": "2026-12-18T22:38:30Z"
   },
   {
    "nr": "R2-5",
@@ -564,8 +566,8 @@
      "markt": "o25",
      "quote": 1.43,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "1:5"
     },
     {
      "id": "BL-1",
@@ -577,8 +579,8 @@
      "markt": "p1",
      "quote": 1.32,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "2:0"
     },
     {
      "id": "PL-1",
@@ -651,5 +653,5 @@
    "letzter_anstoss": "2026-12-20T18:30:00Z"
   }
  ],
- "aktualisiert": "2026-12-18T18:17:45Z"
+ "aktualisiert": "2026-12-18T22:38:30Z"
 }
