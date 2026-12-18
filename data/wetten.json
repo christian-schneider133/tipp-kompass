@@ -8,6 +8,12 @@
    "stand": "2026-12-11",
    "veroeffentlicht": "2026-12-12T08:37:06Z",
    "wetten": 9
+  },
+  {
+   "nr": 2,
+   "stand": "2026-12-18",
+   "veroeffentlicht": "2026-12-18T18:17:45Z",
+   "wetten": 9
   }
  ],
  "wetten": [
@@ -331,7 +337,319 @@
    "gewinn": -20.0,
    "letzter_anstoss": "2026-12-13T17:30:00Z",
    "ausgewertet_am": "2026-12-12T22:39:29Z"
+  },
+  {
+   "nr": "R2-1",
+   "runde": 2,
+   "art": "top",
+   "titel": "FC Barcelona – Real Sociedad San Sebastian: Barcelona gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.12,
+   "legs": [
+    {
+     "id": "LL-4",
+     "liga": "La Liga",
+     "anstoss": "2026-12-19T20:00:00Z",
+     "heim": "FC Barcelona",
+     "gast": "Real Sociedad San Sebastian",
+     "tipp": "Barcelona gewinnt",
+     "markt": "p1",
+     "quote": 1.12,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-19T20:00:00Z"
+  },
+  {
+   "nr": "R2-2",
+   "runde": 2,
+   "art": "top",
+   "titel": "Chelsea FC – Aston Villa: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.53,
+   "legs": [
+    {
+     "id": "PL-10",
+     "liga": "Premier League",
+     "anstoss": "2026-12-21T20:00:00Z",
+     "heim": "Chelsea FC",
+     "gast": "Aston Villa",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.53,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-21T20:00:00Z"
+  },
+  {
+   "nr": "R2-3",
+   "runde": 2,
+   "art": "top",
+   "titel": "US Lecce – Inter Mailand: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.43,
+   "legs": [
+    {
+     "id": "SA-2",
+     "liga": "Serie A",
+     "anstoss": "2026-12-18T19:45:00Z",
+     "heim": "US Lecce",
+     "gast": "Inter Mailand",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.43,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-18T19:45:00Z"
+  },
+  {
+   "nr": "R2-4",
+   "runde": 2,
+   "art": "top",
+   "titel": "Bayern München – Werder Bremen: Bayern München gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.32,
+   "legs": [
+    {
+     "id": "BL-1",
+     "liga": "Bundesliga",
+     "anstoss": "2026-12-18T19:30:00Z",
+     "heim": "Bayern München",
+     "gast": "Werder Bremen",
+     "tipp": "Bayern München gewinnt",
+     "markt": "p1",
+     "quote": 1.32,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-18T19:30:00Z"
+  },
+  {
+   "nr": "R2-5",
+   "runde": 2,
+   "art": "top",
+   "titel": "Brentford FC – Newcastle United: Brentford oder Remis (1X)",
+   "einsatz": 20.0,
+   "quote": 1.28,
+   "legs": [
+    {
+     "id": "PL-1",
+     "liga": "Premier League",
+     "anstoss": "2026-12-19T12:30:00Z",
+     "heim": "Brentford FC",
+     "gast": "Newcastle United",
+     "tipp": "Brentford oder Remis (1X)",
+     "markt": "x1",
+     "quote": 1.28,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-19T12:30:00Z"
+  },
+  {
+   "nr": "R2-6",
+   "runde": 2,
+   "art": "value",
+   "titel": "Liverpool FC – Tottenham Hotspur: Unter 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 2.24,
+   "legs": [
+    {
+     "id": "PL-5",
+     "liga": "Premier League",
+     "anstoss": "2026-12-19T17:30:00Z",
+     "heim": "Liverpool FC",
+     "gast": "Tottenham Hotspur",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.24,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-19T17:30:00Z"
+  },
+  {
+   "nr": "R2-7",
+   "runde": 2,
+   "art": "value",
+   "titel": "FC Thun Berner Oberland – FC Sion: Sion gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.9,
+   "legs": [
+    {
+     "id": "SSL-6",
+     "liga": "Super League",
+     "anstoss": "2026-12-20T15:30:00Z",
+     "heim": "FC Thun Berner Oberland",
+     "gast": "FC Sion",
+     "tipp": "Sion gewinnt",
+     "markt": "p2",
+     "quote": 1.9,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-20T15:30:00Z"
+  },
+  {
+   "nr": "R2-8",
+   "runde": 2,
+   "art": "kombi_top",
+   "titel": "Top-Kombi (5 Tipps)",
+   "einsatz": 20.0,
+   "quote": 4.14,
+   "legs": [
+    {
+     "id": "LL-4",
+     "liga": "La Liga",
+     "anstoss": "2026-12-19T20:00:00Z",
+     "heim": "FC Barcelona",
+     "gast": "Real Sociedad San Sebastian",
+     "tipp": "Barcelona gewinnt",
+     "markt": "p1",
+     "quote": 1.12,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-10",
+     "liga": "Premier League",
+     "anstoss": "2026-12-21T20:00:00Z",
+     "heim": "Chelsea FC",
+     "gast": "Aston Villa",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.53,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "SA-2",
+     "liga": "Serie A",
+     "anstoss": "2026-12-18T19:45:00Z",
+     "heim": "US Lecce",
+     "gast": "Inter Mailand",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.43,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "BL-1",
+     "liga": "Bundesliga",
+     "anstoss": "2026-12-18T19:30:00Z",
+     "heim": "Bayern München",
+     "gast": "Werder Bremen",
+     "tipp": "Bayern München gewinnt",
+     "markt": "p1",
+     "quote": 1.32,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-1",
+     "liga": "Premier League",
+     "anstoss": "2026-12-19T12:30:00Z",
+     "heim": "Brentford FC",
+     "gast": "Newcastle United",
+     "tipp": "Brentford oder Remis (1X)",
+     "markt": "x1",
+     "quote": 1.28,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-21T20:00:00Z"
+  },
+  {
+   "nr": "R2-9",
+   "runde": 2,
+   "art": "kombi_value",
+   "titel": "Value-Kombi (3 Tipps)",
+   "einsatz": 20.0,
+   "quote": 9.79,
+   "legs": [
+    {
+     "id": "PL-5",
+     "liga": "Premier League",
+     "anstoss": "2026-12-19T17:30:00Z",
+     "heim": "Liverpool FC",
+     "gast": "Tottenham Hotspur",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.24,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "SSL-6",
+     "liga": "Super League",
+     "anstoss": "2026-12-20T15:30:00Z",
+     "heim": "FC Thun Berner Oberland",
+     "gast": "FC Sion",
+     "tipp": "Sion gewinnt",
+     "markt": "p2",
+     "quote": 1.9,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "BL-9",
+     "liga": "Bundesliga",
+     "anstoss": "2026-12-20T18:30:00Z",
+     "heim": "FC Schalke 04",
+     "gast": "Borussia Mönchengladbach",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.3,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-20T18:30:00Z"
   }
  ],
- "aktualisiert": "2026-12-17T22:38:51Z"
+ "aktualisiert": "2026-12-18T18:17:45Z"
 }
