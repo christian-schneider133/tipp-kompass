@@ -356,13 +356,14 @@
      "markt": "p1",
      "quote": 1.12,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "3:0"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-19T20:00:00Z"
+   "status": "gewonnen",
+   "gewinn": 2.4,
+   "letzter_anstoss": "2026-12-19T20:00:00Z",
+   "ausgewertet_am": "2026-12-19T22:38:31Z"
   },
   {
    "nr": "R2-2",
@@ -462,13 +463,14 @@
      "markt": "x1",
      "quote": 1.28,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "verloren",
+     "resultat": "1:4"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-19T12:30:00Z"
+   "status": "verloren",
+   "gewinn": -20,
+   "letzter_anstoss": "2026-12-19T12:30:00Z",
+   "ausgewertet_am": "2026-12-19T22:38:31Z"
   },
   {
    "nr": "R2-6",
@@ -488,13 +490,14 @@
      "markt": "u25",
      "quote": 2.24,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "verloren",
+     "resultat": "2:1"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-19T17:30:00Z"
+   "status": "verloren",
+   "gewinn": -20,
+   "letzter_anstoss": "2026-12-19T17:30:00Z",
+   "ausgewertet_am": "2026-12-19T22:38:31Z"
   },
   {
    "nr": "R2-7",
@@ -540,8 +543,8 @@
      "markt": "p1",
      "quote": 1.12,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "3:0"
     },
     {
      "id": "PL-10",
@@ -592,13 +595,14 @@
      "markt": "x1",
      "quote": 1.28,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "verloren",
+     "resultat": "1:4"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-21T20:00:00Z"
+   "status": "verloren",
+   "gewinn": -20,
+   "letzter_anstoss": "2026-12-21T20:00:00Z",
+   "ausgewertet_am": "2026-12-19T22:38:31Z"
   },
   {
    "nr": "R2-9",
@@ -618,8 +622,8 @@
      "markt": "u25",
      "quote": 2.24,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "verloren",
+     "resultat": "2:1"
     },
     {
      "id": "SSL-6",
@@ -648,10 +652,11 @@
      "resultat": null
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-20T18:30:00Z"
+   "status": "verloren",
+   "gewinn": -20,
+   "letzter_anstoss": "2026-12-20T18:30:00Z",
+   "ausgewertet_am": "2026-12-19T22:38:31Z"
   }
  ],
- "aktualisiert": "2026-12-18T22:38:30Z"
+ "aktualisiert": "2026-12-19T22:38:31Z"
 }
