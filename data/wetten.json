@@ -517,13 +517,14 @@
      "markt": "p2",
      "quote": 1.9,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "0:1"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-20T15:30:00Z"
+   "status": "gewonnen",
+   "gewinn": 18.0,
+   "letzter_anstoss": "2026-12-20T15:30:00Z",
+   "ausgewertet_am": "2026-12-20T22:38:09Z"
   },
   {
    "nr": "R2-8",
@@ -658,5 +659,5 @@
    "ausgewertet_am": "2026-12-19T22:38:31Z"
   }
  ],
- "aktualisiert": "2026-12-19T22:38:31Z"
+ "aktualisiert": "2026-12-20T22:38:09Z"
 }
