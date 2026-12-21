@@ -383,13 +383,14 @@
      "markt": "o25",
      "quote": 1.53,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "verloren",
+     "resultat": "0:2"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-21T20:00:00Z"
+   "status": "verloren",
+   "gewinn": -20,
+   "letzter_anstoss": "2026-12-21T20:00:00Z",
+   "ausgewertet_am": "2026-12-21T22:45:00Z"
   },
   {
    "nr": "R2-3",
@@ -659,5 +660,5 @@
    "ausgewertet_am": "2026-12-19T22:38:31Z"
   }
  ],
- "aktualisiert": "2026-12-20T22:38:09Z"
+ "aktualisiert": "2026-12-21T22:45:00Z"
 }
