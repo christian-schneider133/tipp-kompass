@@ -14,6 +14,12 @@
    "stand": "2026-12-18",
    "veroeffentlicht": "2026-12-18T18:17:45Z",
    "wetten": 9
+  },
+  {
+   "nr": 3,
+   "stand": "2026-12-25",
+   "veroeffentlicht": "2026-12-25T18:17:49Z",
+   "wetten": 9
   }
  ],
  "wetten": [
@@ -658,7 +664,319 @@
    "gewinn": -20,
    "letzter_anstoss": "2026-12-20T18:30:00Z",
    "ausgewertet_am": "2026-12-19T22:38:31Z"
+  },
+  {
+   "nr": "R3-1",
+   "runde": 3,
+   "art": "top",
+   "titel": "Manchester United – Nottingham Forest: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.61,
+   "legs": [
+    {
+     "id": "PL-9",
+     "liga": "Premier League",
+     "anstoss": "2026-12-27T16:30:00Z",
+     "heim": "Manchester United",
+     "gast": "Nottingham Forest",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.61,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-27T16:30:00Z"
+  },
+  {
+   "nr": "R3-2",
+   "runde": 3,
+   "art": "top",
+   "titel": "Fulham FC – Arsenal FC: Unter 3,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.34,
+   "legs": [
+    {
+     "id": "PL-16",
+     "liga": "Premier League",
+     "anstoss": "2026-12-30T19:30:00Z",
+     "heim": "Fulham FC",
+     "gast": "Arsenal FC",
+     "tipp": "Unter 3,5 Tore",
+     "markt": "u35",
+     "quote": 1.34,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-30T19:30:00Z"
+  },
+  {
+   "nr": "R3-3",
+   "runde": 3,
+   "art": "top",
+   "titel": "Manchester United – Sunderland AFC: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.34,
+   "legs": [
+    {
+     "id": "PL-17",
+     "liga": "Premier League",
+     "anstoss": "2026-12-30T19:30:00Z",
+     "heim": "Manchester United",
+     "gast": "Sunderland AFC",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.34,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-30T19:30:00Z"
+  },
+  {
+   "nr": "R3-4",
+   "runde": 3,
+   "art": "top",
+   "titel": "Ipswich Town – Chelsea FC: Chelsea oder Remis (X2)",
+   "einsatz": 20.0,
+   "quote": 1.22,
+   "legs": [
+    {
+     "id": "PL-20",
+     "liga": "Premier League",
+     "anstoss": "2026-12-30T20:15:00Z",
+     "heim": "Ipswich Town",
+     "gast": "Chelsea FC",
+     "tipp": "Chelsea oder Remis (X2)",
+     "markt": "x2",
+     "quote": 1.22,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-30T20:15:00Z"
+  },
+  {
+   "nr": "R3-5",
+   "runde": 3,
+   "art": "top",
+   "titel": "Coventry City – Chelsea FC: Chelsea oder Remis (X2)",
+   "einsatz": 20.0,
+   "quote": 1.18,
+   "legs": [
+    {
+     "id": "PL-8",
+     "liga": "Premier League",
+     "anstoss": "2026-12-27T14:00:00Z",
+     "heim": "Coventry City",
+     "gast": "Chelsea FC",
+     "tipp": "Chelsea oder Remis (X2)",
+     "markt": "x2",
+     "quote": 1.18,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-27T14:00:00Z"
+  },
+  {
+   "nr": "R3-6",
+   "runde": 3,
+   "art": "value",
+   "titel": "Hull City – Leeds United: Hull City oder Remis (1X)",
+   "einsatz": 20.0,
+   "quote": 2.11,
+   "legs": [
+    {
+     "id": "PL-11",
+     "liga": "Premier League",
+     "anstoss": "2026-12-29T19:30:00Z",
+     "heim": "Hull City",
+     "gast": "Leeds United",
+     "tipp": "Hull City oder Remis (1X)",
+     "markt": "x1",
+     "quote": 2.11,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-29T19:30:00Z"
+  },
+  {
+   "nr": "R3-7",
+   "runde": 3,
+   "art": "value",
+   "titel": "Manchester United – Nottingham Forest: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.61,
+   "legs": [
+    {
+     "id": "PL-9",
+     "liga": "Premier League",
+     "anstoss": "2026-12-27T16:30:00Z",
+     "heim": "Manchester United",
+     "gast": "Nottingham Forest",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.61,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-27T16:30:00Z"
+  },
+  {
+   "nr": "R3-8",
+   "runde": 3,
+   "art": "kombi_top",
+   "titel": "Top-Kombi (5 Tipps)",
+   "einsatz": 20.0,
+   "quote": 4.16,
+   "legs": [
+    {
+     "id": "PL-9",
+     "liga": "Premier League",
+     "anstoss": "2026-12-27T16:30:00Z",
+     "heim": "Manchester United",
+     "gast": "Nottingham Forest",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.61,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-16",
+     "liga": "Premier League",
+     "anstoss": "2026-12-30T19:30:00Z",
+     "heim": "Fulham FC",
+     "gast": "Arsenal FC",
+     "tipp": "Unter 3,5 Tore",
+     "markt": "u35",
+     "quote": 1.34,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-17",
+     "liga": "Premier League",
+     "anstoss": "2026-12-30T19:30:00Z",
+     "heim": "Manchester United",
+     "gast": "Sunderland AFC",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.34,
+     "quote_art": "modell",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-20",
+     "liga": "Premier League",
+     "anstoss": "2026-12-30T20:15:00Z",
+     "heim": "Ipswich Town",
+     "gast": "Chelsea FC",
+     "tipp": "Chelsea oder Remis (X2)",
+     "markt": "x2",
+     "quote": 1.22,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-8",
+     "liga": "Premier League",
+     "anstoss": "2026-12-27T14:00:00Z",
+     "heim": "Coventry City",
+     "gast": "Chelsea FC",
+     "tipp": "Chelsea oder Remis (X2)",
+     "markt": "x2",
+     "quote": 1.18,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-30T20:15:00Z"
+  },
+  {
+   "nr": "R3-9",
+   "runde": 3,
+   "art": "kombi_value",
+   "titel": "Value-Kombi (3 Tipps)",
+   "einsatz": 20.0,
+   "quote": 5.84,
+   "legs": [
+    {
+     "id": "PL-11",
+     "liga": "Premier League",
+     "anstoss": "2026-12-29T19:30:00Z",
+     "heim": "Hull City",
+     "gast": "Leeds United",
+     "tipp": "Hull City oder Remis (1X)",
+     "markt": "x1",
+     "quote": 2.11,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-9",
+     "liga": "Premier League",
+     "anstoss": "2026-12-27T16:30:00Z",
+     "heim": "Manchester United",
+     "gast": "Nottingham Forest",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.61,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-18",
+     "liga": "Premier League",
+     "anstoss": "2026-12-30T19:30:00Z",
+     "heim": "Newcastle United",
+     "gast": "Nottingham Forest",
+     "tipp": "Nottingham Forest oder Remis (X2)",
+     "markt": "x2",
+     "quote": 1.72,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2026-12-30T19:30:00Z"
   }
  ],
- "aktualisiert": "2026-12-21T22:45:00Z"
+ "aktualisiert": "2026-12-25T18:17:49Z"
 }
