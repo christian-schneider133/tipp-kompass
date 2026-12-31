@@ -764,13 +764,14 @@
      "markt": "x2",
      "quote": 1.22,
      "quote_art": "markt",
-     "status": "offen",
-     "resultat": null
+     "status": "gewonnen",
+     "resultat": "0:4"
     }
    ],
-   "status": "offen",
-   "gewinn": null,
-   "letzter_anstoss": "2026-12-30T20:15:00Z"
+   "status": "gewonnen",
+   "gewinn": 4.4,
+   "letzter_anstoss": "2026-12-30T20:15:00Z",
+   "ausgewertet_am": "2026-12-31T22:37:52Z"
   },
   {
    "nr": "R3-5",
@@ -986,5 +987,5 @@
    "ausgewertet_am": "2026-12-27T22:38:04Z"
   }
  ],
- "aktualisiert": "2026-12-30T22:38:29Z"
+ "aktualisiert": "2026-12-31T22:37:52Z"
 }
