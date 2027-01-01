@@ -1,244 +1,244 @@
 {
- "runde": 3,
- "stand": "2026-12-25",
- "veroeffentlicht": "2026-12-25T18:17:49Z",
+ "runde": 4,
+ "stand": "2027-01-01",
+ "veroeffentlicht": "2027-01-01T18:17:52Z",
  "top5": [
   {
-   "id": "PL-9",
-   "liga": "Premier League",
-   "anstoss": "2026-12-27T16:30:00Z",
-   "heim": "Manchester United",
-   "gast": "Nottingham Forest",
+   "id": "LL-6",
+   "liga": "La Liga",
+   "anstoss": "2027-01-03T15:15:00Z",
+   "heim": "Real Madrid",
+   "gast": "Getafe CF",
+   "tipp": "Real Madrid gewinnt",
+   "markt": "p1",
+   "p": 89,
+   "quote": 1.08,
+   "quote_art": "markt",
+   "text": "Real Madrid (2.) empfängt Getafe (16.). Form: Real Madrid SSSUS, Getafe SSNSN (neuestes Spiel zuerst). Das Modell erwartet 2,90 zu 0,30 Tore und sieht 89 % Heimsieg, 9 % Remis, 2 % Auswärtssieg. Courtois fällt voraussichtlich aus (Bänderzerrung im Knöchel, Lunin im Tor); Endrick fehlt (Fussbruch).",
+   "gruende": [
+    "Courtois fällt voraussichtlich aus (Bänderzerrung im Knöchel, Lunin im Tor); Endrick fehlt (Fussbruch).",
+    "Real Madrid: 7-0-1 zu Hause, 3,1 Tore pro Spiel",
+    "Getafe: 0-1-7 auswärts, 0:16 Tore"
+   ],
+   "sterne": 4
+  },
+  {
+   "id": "SA-6",
+   "liga": "Serie A",
+   "anstoss": "2027-01-03T11:30:00Z",
+   "heim": "Inter Mailand",
+   "gast": "US Sassuolo",
    "tipp": "Über 2,5 Tore",
    "markt": "o25",
+   "p": 82,
+   "quote": 1.3,
+   "quote_art": "markt",
+   "text": "Inter Mailand (2.) empfängt Sassuolo (15.). Form: Inter Mailand SUNUS, Sassuolo SSNUN (neuestes Spiel zuerst). Das Modell erwartet 3,43 zu 1,05 Tore und sieht 81 % Heimsieg, 11 % Remis, 8 % Auswärtssieg. Inter ohne Dimarco (Oberschenkel), Carlos Augusto fraglich. Sassuolo ohne den gesperrten Berardi sowie Adžić und Leysen.",
+   "gruende": [
+    "Inter ohne Dimarco (Oberschenkel), Carlos Augusto fraglich. Sassuolo ohne den gesperrten Berardi sowie Adžić und Leysen.",
+    "Inter Mailand: 7-1-0 zu Hause, 3,2 Tore pro Spiel",
+    "Sassuolo: 1-1-6 auswärts, 8:17 Tore"
+   ],
+   "sterne": 4
+  },
+  {
+   "id": "L1-5",
+   "liga": "Ligue 1",
+   "anstoss": "2027-01-02T20:00:00Z",
+   "heim": "ES Troyes AC",
+   "gast": "Stade Rennais",
+   "tipp": "Über 2,5 Tore",
+   "markt": "o25",
+   "p": 82,
+   "quote": 1.57,
+   "quote_art": "markt",
+   "text": "Troyes AC (14.) empfängt Stade Rennais (6.). Form: Troyes AC SNNSN, Stade Rennais SSSNN (neuestes Spiel zuerst). Das Modell erwartet 2,08 zu 2,39 Tore und sieht 34 % Heimsieg, 20 % Remis, 46 % Auswärtssieg.",
+   "gruende": [
+    "Troyes AC: 2-1-4 zu Hause, 1,3 Tore pro Spiel",
+    "Stade Rennais: 1-1-4 auswärts, 10:18 Tore",
+    "Modell erwartet 4,5 Tore (xG 2,08 : 2,39), Ligaschnitt 2,92"
+   ],
+   "sterne": 4
+  },
+  {
+   "id": "SA-1",
+   "liga": "Serie A",
+   "anstoss": "2027-01-02T11:30:00Z",
+   "heim": "Cagliari Calcio",
+   "gast": "FC Genua",
+   "tipp": "Unter 2,5 Tore",
+   "markt": "u25",
+   "p": 81,
+   "quote": 1.51,
+   "quote_art": "markt",
+   "text": "Cagliari (13.) empfängt Genua (14.). Form: Cagliari NUNNN, Genua NNUNS (neuestes Spiel zuerst). Das Modell erwartet 0,78 zu 0,76 Tore und sieht 31 % Heimsieg, 38 % Remis, 31 % Auswärtssieg.",
+   "gruende": [
+    "Cagliari: 2-2-3 zu Hause, 0,4 Tore pro Spiel",
+    "Genua: 2-0-5 auswärts, 5:13 Tore",
+    "Modell erwartet 1,5 Tore (xG 0,78 : 0,76), Ligaschnitt 3,11"
+   ],
+   "sterne": 4
+  },
+  {
+   "id": "LL-4",
+   "liga": "La Liga",
+   "anstoss": "2027-01-02T20:00:00Z",
+   "heim": "Espanyol Barcelona",
+   "gast": "FC Barcelona",
+   "tipp": "Barcelona gewinnt",
+   "markt": "p2",
    "p": 79,
-   "quote": 1.61,
+   "quote": 1.16,
    "quote_art": "markt",
-   "text": "Manchester United (20.) empfängt Nottingham Forest (13.). Form: Manchester United NNUSN, Nottingham Forest SUUUS (neuestes Spiel zuerst). Das Modell erwartet 2,21 zu 2,04 Tore und sieht 43 % Heimsieg, 20 % Remis, 37 % Auswärtssieg. United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
+   "text": "Espanyol Barcelona (10.) empfängt Barcelona (1.). Form: Espanyol Barcelona SUUUS, Barcelona SSSSS (neuestes Spiel zuerst). Das Modell erwartet 0,68 zu 2,70 Tore und sieht 7 % Heimsieg, 14 % Remis, 79 % Auswärtssieg. Barcelona ohne Frenkie de Jong, Bardghji und Abdelkarim (verletzt), Gerard Martín gesperrt. Espanyol ohne Calatrava, Expósito und Moscardó.",
    "gruende": [
-    "United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
-    "Manchester United: 2-2-3 zu Hause, 1,9 Tore pro Spiel",
-    "Nottingham Forest: 1-4-3 auswärts, 9:14 Tore"
-   ],
-   "sterne": 4
-  },
-  {
-   "id": "PL-16",
-   "liga": "Premier League",
-   "anstoss": "2026-12-30T19:30:00Z",
-   "heim": "Fulham FC",
-   "gast": "Arsenal FC",
-   "tipp": "Unter 3,5 Tore",
-   "markt": "u35",
-   "p": 75,
-   "quote": 1.34,
-   "quote_art": "modell",
-   "text": "Fulham (17.) empfängt Arsenal (1.). Form: Fulham NNUUN, Arsenal SSNUU (neuestes Spiel zuerst). Das Modell erwartet 0,86 zu 1,71 Tore und sieht 18 % Heimsieg, 25 % Remis, 57 % Auswärtssieg. Saka (Oberschenkel) dürfte bei Arsenal weiterhin fehlen.",
-   "gruende": [
-    "Saka (Oberschenkel) dürfte bei Arsenal weiterhin fehlen.",
-    "Fulham: 1-2-4 zu Hause, 1,1 Tore pro Spiel",
-    "Arsenal: 4-3-1 auswärts, 9:7 Tore"
-   ],
-   "sterne": 3
-  },
-  {
-   "id": "PL-17",
-   "liga": "Premier League",
-   "anstoss": "2026-12-30T19:30:00Z",
-   "heim": "Manchester United",
-   "gast": "Sunderland AFC",
-   "tipp": "Über 2,5 Tore",
-   "markt": "o25",
-   "p": 75,
-   "quote": 1.34,
-   "quote_art": "modell",
-   "text": "Manchester United (20.) empfängt Sunderland (16.). Form: Manchester United NNUSN, Sunderland UUNSN (neuestes Spiel zuerst). Das Modell erwartet 2,41 zu 1,54 Tore und sieht 56 % Heimsieg, 20 % Remis, 24 % Auswärtssieg.",
-   "gruende": [
-    "Manchester United: 2-2-3 zu Hause, 1,9 Tore pro Spiel",
-    "Sunderland: 1-2-5 auswärts, 8:15 Tore",
-    "Modell erwartet 3,9 Tore (xG 2,41 : 1,54), Ligaschnitt 2,83"
-   ],
-   "sterne": 4
-  },
-  {
-   "id": "PL-20",
-   "liga": "Premier League",
-   "anstoss": "2026-12-30T20:15:00Z",
-   "heim": "Ipswich Town",
-   "gast": "Chelsea FC",
-   "tipp": "Chelsea oder Remis (X2)",
-   "markt": "x2",
-   "p": 75,
-   "quote": 1.22,
-   "quote_art": "markt",
-   "text": "Ipswich Town (19.) empfängt Chelsea (10.). Form: Ipswich Town NNNNU, Chelsea NUSSN (neuestes Spiel zuerst). Das Modell erwartet 1,29 zu 1,93 Tore und sieht 25 % Heimsieg, 23 % Remis, 52 % Auswärtssieg. Reece James (Knie) und Hato (Rücken) bei Chelsea weiter fraglich; Colwill nach Sperre zurück.",
-   "gruende": [
-    "Reece James (Knie) und Hato (Rücken) bei Chelsea weiter fraglich; Colwill nach Sperre zurück.",
-    "Ipswich Town: 2-2-3 zu Hause, 1,1 Tore pro Spiel",
-    "Chelsea: 2-1-4 auswärts, 11:14 Tore"
-   ],
-   "sterne": 4
-  },
-  {
-   "id": "PL-8",
-   "liga": "Premier League",
-   "anstoss": "2026-12-27T14:00:00Z",
-   "heim": "Coventry City",
-   "gast": "Chelsea FC",
-   "tipp": "Chelsea oder Remis (X2)",
-   "markt": "x2",
-   "p": 74,
-   "quote": 1.18,
-   "quote_art": "markt",
-   "text": "Coventry City (15.) empfängt Chelsea (10.). Form: Coventry City UNNSN, Chelsea NUSSN (neuestes Spiel zuerst). Das Modell erwartet 1,47 zu 2,16 Tore und sieht 26 % Heimsieg, 21 % Remis, 53 % Auswärtssieg. Chelsea ohne Reece James (Knie) und Hato (Rücken), Colwill gesperrt; João Pedro nach Verletzung fraglich für die Startelf.",
-   "gruende": [
-    "Chelsea ohne Reece James (Knie) und Hato (Rücken), Colwill gesperrt; João Pedro nach Verletzung fraglich für die Startelf.",
-    "Coventry City: 4-0-4 zu Hause, 1,5 Tore pro Spiel",
-    "Chelsea: 2-1-4 auswärts, 11:14 Tore"
+    "Barcelona ohne Frenkie de Jong, Bardghji und Abdelkarim (verletzt), Gerard Martín gesperrt. Espanyol ohne Calatrava, Expósito und Moscardó.",
+    "Espanyol Barcelona: 1-4-3 zu Hause, 0,9 Tore pro Spiel",
+    "Barcelona: 8-0-0 auswärts, 35:7 Tore"
    ],
    "sterne": 3
   }
  ],
  "value": [
   {
-   "id": "PL-11",
-   "liga": "Premier League",
-   "anstoss": "2026-12-29T19:30:00Z",
-   "heim": "Hull City",
-   "gast": "Leeds United",
-   "tipp": "Hull City oder Remis (1X)",
-   "markt": "x1",
-   "p": 56,
-   "quote": 2.11,
+   "id": "SA-7",
+   "liga": "Serie A",
+   "anstoss": "2027-01-03T14:00:00Z",
+   "heim": "Como 1907",
+   "gast": "US Lecce",
+   "tipp": "Unter 2,5 Tore",
+   "markt": "u25",
+   "p": 59,
+   "quote": 2.61,
    "quote_art": "markt",
-   "text": "Hull City (9.) empfängt Leeds United (5.). Form: Hull City NSSUS, Leeds United SUSNS (neuestes Spiel zuerst). Das Modell erwartet 0,88 zu 1,24 Tore und sieht 26 % Heimsieg, 30 % Remis, 44 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
+   "text": "Como (5.) empfängt Lecce (16.). Form: Como USUNS, Lecce NNSNN (neuestes Spiel zuerst). Das Modell erwartet 1,88 zu 0,46 Tore und sieht 71 % Heimsieg, 21 % Remis, 8 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
    "gruende": [
-    "Hull City: 3-5-0 zu Hause, 1,5 Tore pro Spiel",
-    "Leeds United: 2-3-3 auswärts, 7:8 Tore",
-    "Form der letzten 5: Hull City 10 Punkte, Leeds United 10 Punkte"
+    "Como: 6-1-0 zu Hause, 1,7 Tore pro Spiel",
+    "Lecce: 3-1-4 auswärts, 8:13 Tore",
+    "Modell erwartet 2,3 Tore (xG 1,88 : 0,46), Ligaschnitt 3,11"
    ],
    "sterne": 2,
-   "warum": "Modell 56 % für «Hull City oder Remis (1X)», die Quote 2,11 unterstellt nur rund 47 %. Hull City ist zu Hause 3-5-0."
+   "warum": "Modell 59 % für «Unter 2,5 Tore», die Quote 2,61 unterstellt nur rund 38 %. Como ist zu Hause 6-1-0."
   },
   {
-   "id": "PL-9",
+   "id": "PL-2",
    "liga": "Premier League",
-   "anstoss": "2026-12-27T16:30:00Z",
-   "heim": "Manchester United",
-   "gast": "Nottingham Forest",
-   "tipp": "Über 2,5 Tore",
-   "markt": "o25",
-   "p": 79,
-   "quote": 1.61,
+   "anstoss": "2027-01-02T12:30:00Z",
+   "heim": "Brighton & Hove Albion",
+   "gast": "Manchester United",
+   "tipp": "Brighton & Hove Albion gewinnt",
+   "markt": "p1",
+   "p": 66,
+   "quote": 1.8,
    "quote_art": "markt",
-   "text": "Manchester United (20.) empfängt Nottingham Forest (13.). Form: Manchester United NNUSN, Nottingham Forest SUUUS (neuestes Spiel zuerst). Das Modell erwartet 2,21 zu 2,04 Tore und sieht 43 % Heimsieg, 20 % Remis, 37 % Auswärtssieg. United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
+   "text": "Brighton & Hove Albion (3.) empfängt Manchester United (15.). Form: Brighton & Hove Albion USSUS, Manchester United SSNNU (neuestes Spiel zuerst). Das Modell erwartet 2,60 zu 1,22 Tore und sieht 66 % Heimsieg, 18 % Remis, 16 % Auswärtssieg.",
    "gruende": [
-    "United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
-    "Manchester United: 2-2-3 zu Hause, 1,9 Tore pro Spiel",
-    "Nottingham Forest: 1-4-3 auswärts, 9:14 Tore"
+    "Brighton & Hove Albion: 6-1-1 zu Hause, 2,6 Tore pro Spiel",
+    "Manchester United: 0-3-6 auswärts, 8:19 Tore",
+    "Form der letzten 5: Brighton & Hove Albion 11 Punkte, Manchester United 7 Punkte"
    ],
-   "sterne": 4,
-   "warum": "Modell 79 % für «Über 2,5 Tore», die Quote 1,61 unterstellt nur rund 62 %. Manchester United ist zu Hause 2-2-3."
+   "sterne": 3,
+   "warum": "Modell 66 % für «Brighton & Hove Albion gewinnt», die Quote 1,80 unterstellt nur rund 56 %. Brighton & Hove Albion ist zu Hause 6-1-1."
   }
  ],
  "kombi_top": {
   "titel": "Top-Kombi",
   "text": "Die 5 Top-Tipps in einem Schein. Tiefe Einzelquoten, zusammen eine ordentliche Gesamtquote.",
-  "quote": 4.16,
-  "p": 25,
+  "quote": 3.86,
+  "p": 38,
   "legs": [
    {
-    "id": "PL-9",
-    "liga": "Premier League",
-    "anstoss": "2026-12-27T16:30:00Z",
-    "heim": "Manchester United",
-    "gast": "Nottingham Forest",
+    "id": "LL-6",
+    "liga": "La Liga",
+    "anstoss": "2027-01-03T15:15:00Z",
+    "heim": "Real Madrid",
+    "gast": "Getafe CF",
+    "tipp": "Real Madrid gewinnt",
+    "markt": "p1",
+    "p": 89,
+    "quote": 1.08,
+    "quote_art": "markt",
+    "text": "Real Madrid (2.) empfängt Getafe (16.). Form: Real Madrid SSSUS, Getafe SSNSN (neuestes Spiel zuerst). Das Modell erwartet 2,90 zu 0,30 Tore und sieht 89 % Heimsieg, 9 % Remis, 2 % Auswärtssieg. Courtois fällt voraussichtlich aus (Bänderzerrung im Knöchel, Lunin im Tor); Endrick fehlt (Fussbruch).",
+    "gruende": [
+     "Courtois fällt voraussichtlich aus (Bänderzerrung im Knöchel, Lunin im Tor); Endrick fehlt (Fussbruch).",
+     "Real Madrid: 7-0-1 zu Hause, 3,1 Tore pro Spiel",
+     "Getafe: 0-1-7 auswärts, 0:16 Tore"
+    ],
+    "sterne": 4
+   },
+   {
+    "id": "SA-6",
+    "liga": "Serie A",
+    "anstoss": "2027-01-03T11:30:00Z",
+    "heim": "Inter Mailand",
+    "gast": "US Sassuolo",
     "tipp": "Über 2,5 Tore",
     "markt": "o25",
+    "p": 82,
+    "quote": 1.3,
+    "quote_art": "markt",
+    "text": "Inter Mailand (2.) empfängt Sassuolo (15.). Form: Inter Mailand SUNUS, Sassuolo SSNUN (neuestes Spiel zuerst). Das Modell erwartet 3,43 zu 1,05 Tore und sieht 81 % Heimsieg, 11 % Remis, 8 % Auswärtssieg. Inter ohne Dimarco (Oberschenkel), Carlos Augusto fraglich. Sassuolo ohne den gesperrten Berardi sowie Adžić und Leysen.",
+    "gruende": [
+     "Inter ohne Dimarco (Oberschenkel), Carlos Augusto fraglich. Sassuolo ohne den gesperrten Berardi sowie Adžić und Leysen.",
+     "Inter Mailand: 7-1-0 zu Hause, 3,2 Tore pro Spiel",
+     "Sassuolo: 1-1-6 auswärts, 8:17 Tore"
+    ],
+    "sterne": 4
+   },
+   {
+    "id": "L1-5",
+    "liga": "Ligue 1",
+    "anstoss": "2027-01-02T20:00:00Z",
+    "heim": "ES Troyes AC",
+    "gast": "Stade Rennais",
+    "tipp": "Über 2,5 Tore",
+    "markt": "o25",
+    "p": 82,
+    "quote": 1.57,
+    "quote_art": "markt",
+    "text": "Troyes AC (14.) empfängt Stade Rennais (6.). Form: Troyes AC SNNSN, Stade Rennais SSSNN (neuestes Spiel zuerst). Das Modell erwartet 2,08 zu 2,39 Tore und sieht 34 % Heimsieg, 20 % Remis, 46 % Auswärtssieg.",
+    "gruende": [
+     "Troyes AC: 2-1-4 zu Hause, 1,3 Tore pro Spiel",
+     "Stade Rennais: 1-1-4 auswärts, 10:18 Tore",
+     "Modell erwartet 4,5 Tore (xG 2,08 : 2,39), Ligaschnitt 2,92"
+    ],
+    "sterne": 4
+   },
+   {
+    "id": "SA-1",
+    "liga": "Serie A",
+    "anstoss": "2027-01-02T11:30:00Z",
+    "heim": "Cagliari Calcio",
+    "gast": "FC Genua",
+    "tipp": "Unter 2,5 Tore",
+    "markt": "u25",
+    "p": 81,
+    "quote": 1.51,
+    "quote_art": "markt",
+    "text": "Cagliari (13.) empfängt Genua (14.). Form: Cagliari NUNNN, Genua NNUNS (neuestes Spiel zuerst). Das Modell erwartet 0,78 zu 0,76 Tore und sieht 31 % Heimsieg, 38 % Remis, 31 % Auswärtssieg.",
+    "gruende": [
+     "Cagliari: 2-2-3 zu Hause, 0,4 Tore pro Spiel",
+     "Genua: 2-0-5 auswärts, 5:13 Tore",
+     "Modell erwartet 1,5 Tore (xG 0,78 : 0,76), Ligaschnitt 3,11"
+    ],
+    "sterne": 4
+   },
+   {
+    "id": "LL-4",
+    "liga": "La Liga",
+    "anstoss": "2027-01-02T20:00:00Z",
+    "heim": "Espanyol Barcelona",
+    "gast": "FC Barcelona",
+    "tipp": "Barcelona gewinnt",
+    "markt": "p2",
     "p": 79,
-    "quote": 1.61,
+    "quote": 1.16,
     "quote_art": "markt",
-    "text": "Manchester United (20.) empfängt Nottingham Forest (13.). Form: Manchester United NNUSN, Nottingham Forest SUUUS (neuestes Spiel zuerst). Das Modell erwartet 2,21 zu 2,04 Tore und sieht 43 % Heimsieg, 20 % Remis, 37 % Auswärtssieg. United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
+    "text": "Espanyol Barcelona (10.) empfängt Barcelona (1.). Form: Espanyol Barcelona SUUUS, Barcelona SSSSS (neuestes Spiel zuerst). Das Modell erwartet 0,68 zu 2,70 Tore und sieht 7 % Heimsieg, 14 % Remis, 79 % Auswärtssieg. Barcelona ohne Frenkie de Jong, Bardghji und Abdelkarim (verletzt), Gerard Martín gesperrt. Espanyol ohne Calatrava, Expósito und Moscardó.",
     "gruende": [
-     "United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
-     "Manchester United: 2-2-3 zu Hause, 1,9 Tore pro Spiel",
-     "Nottingham Forest: 1-4-3 auswärts, 9:14 Tore"
-    ],
-    "sterne": 4
-   },
-   {
-    "id": "PL-16",
-    "liga": "Premier League",
-    "anstoss": "2026-12-30T19:30:00Z",
-    "heim": "Fulham FC",
-    "gast": "Arsenal FC",
-    "tipp": "Unter 3,5 Tore",
-    "markt": "u35",
-    "p": 75,
-    "quote": 1.34,
-    "quote_art": "modell",
-    "text": "Fulham (17.) empfängt Arsenal (1.). Form: Fulham NNUUN, Arsenal SSNUU (neuestes Spiel zuerst). Das Modell erwartet 0,86 zu 1,71 Tore und sieht 18 % Heimsieg, 25 % Remis, 57 % Auswärtssieg. Saka (Oberschenkel) dürfte bei Arsenal weiterhin fehlen.",
-    "gruende": [
-     "Saka (Oberschenkel) dürfte bei Arsenal weiterhin fehlen.",
-     "Fulham: 1-2-4 zu Hause, 1,1 Tore pro Spiel",
-     "Arsenal: 4-3-1 auswärts, 9:7 Tore"
-    ],
-    "sterne": 3
-   },
-   {
-    "id": "PL-17",
-    "liga": "Premier League",
-    "anstoss": "2026-12-30T19:30:00Z",
-    "heim": "Manchester United",
-    "gast": "Sunderland AFC",
-    "tipp": "Über 2,5 Tore",
-    "markt": "o25",
-    "p": 75,
-    "quote": 1.34,
-    "quote_art": "modell",
-    "text": "Manchester United (20.) empfängt Sunderland (16.). Form: Manchester United NNUSN, Sunderland UUNSN (neuestes Spiel zuerst). Das Modell erwartet 2,41 zu 1,54 Tore und sieht 56 % Heimsieg, 20 % Remis, 24 % Auswärtssieg.",
-    "gruende": [
-     "Manchester United: 2-2-3 zu Hause, 1,9 Tore pro Spiel",
-     "Sunderland: 1-2-5 auswärts, 8:15 Tore",
-     "Modell erwartet 3,9 Tore (xG 2,41 : 1,54), Ligaschnitt 2,83"
-    ],
-    "sterne": 4
-   },
-   {
-    "id": "PL-20",
-    "liga": "Premier League",
-    "anstoss": "2026-12-30T20:15:00Z",
-    "heim": "Ipswich Town",
-    "gast": "Chelsea FC",
-    "tipp": "Chelsea oder Remis (X2)",
-    "markt": "x2",
-    "p": 75,
-    "quote": 1.22,
-    "quote_art": "markt",
-    "text": "Ipswich Town (19.) empfängt Chelsea (10.). Form: Ipswich Town NNNNU, Chelsea NUSSN (neuestes Spiel zuerst). Das Modell erwartet 1,29 zu 1,93 Tore und sieht 25 % Heimsieg, 23 % Remis, 52 % Auswärtssieg. Reece James (Knie) und Hato (Rücken) bei Chelsea weiter fraglich; Colwill nach Sperre zurück.",
-    "gruende": [
-     "Reece James (Knie) und Hato (Rücken) bei Chelsea weiter fraglich; Colwill nach Sperre zurück.",
-     "Ipswich Town: 2-2-3 zu Hause, 1,1 Tore pro Spiel",
-     "Chelsea: 2-1-4 auswärts, 11:14 Tore"
-    ],
-    "sterne": 4
-   },
-   {
-    "id": "PL-8",
-    "liga": "Premier League",
-    "anstoss": "2026-12-27T14:00:00Z",
-    "heim": "Coventry City",
-    "gast": "Chelsea FC",
-    "tipp": "Chelsea oder Remis (X2)",
-    "markt": "x2",
-    "p": 74,
-    "quote": 1.18,
-    "quote_art": "markt",
-    "text": "Coventry City (15.) empfängt Chelsea (10.). Form: Coventry City UNNSN, Chelsea NUSSN (neuestes Spiel zuerst). Das Modell erwartet 1,47 zu 2,16 Tore und sieht 26 % Heimsieg, 21 % Remis, 53 % Auswärtssieg. Chelsea ohne Reece James (Knie) und Hato (Rücken), Colwill gesperrt; João Pedro nach Verletzung fraglich für die Startelf.",
-    "gruende": [
-     "Chelsea ohne Reece James (Knie) und Hato (Rücken), Colwill gesperrt; João Pedro nach Verletzung fraglich für die Startelf.",
-     "Coventry City: 4-0-4 zu Hause, 1,5 Tore pro Spiel",
-     "Chelsea: 2-1-4 auswärts, 11:14 Tore"
+     "Barcelona ohne Frenkie de Jong, Bardghji und Abdelkarim (verletzt), Gerard Martín gesperrt. Espanyol ohne Calatrava, Expósito und Moscardó.",
+     "Espanyol Barcelona: 1-4-3 zu Hause, 0,9 Tore pro Spiel",
+     "Barcelona: 8-0-0 auswärts, 35:7 Tore"
     ],
     "sterne": 3
    }
@@ -247,67 +247,67 @@
  "kombi_value": {
   "titel": "Value-Kombi",
   "text": "Value-Tipps in einem Schein. Deutlich höhere Quote, aber auch deutlich mehr Risiko als die Top-Kombi.",
-  "quote": 5.84,
-  "p": 27,
+  "quote": 11.23,
+  "p": 19,
   "legs": [
    {
-    "id": "PL-11",
-    "liga": "Premier League",
-    "anstoss": "2026-12-29T19:30:00Z",
-    "heim": "Hull City",
-    "gast": "Leeds United",
-    "tipp": "Hull City oder Remis (1X)",
-    "markt": "x1",
-    "p": 56,
-    "quote": 2.11,
+    "id": "SA-7",
+    "liga": "Serie A",
+    "anstoss": "2027-01-03T14:00:00Z",
+    "heim": "Como 1907",
+    "gast": "US Lecce",
+    "tipp": "Unter 2,5 Tore",
+    "markt": "u25",
+    "p": 59,
+    "quote": 2.61,
     "quote_art": "markt",
-    "text": "Hull City (9.) empfängt Leeds United (5.). Form: Hull City NSSUS, Leeds United SUSNS (neuestes Spiel zuerst). Das Modell erwartet 0,88 zu 1,24 Tore und sieht 26 % Heimsieg, 30 % Remis, 44 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
+    "text": "Como (5.) empfängt Lecce (16.). Form: Como USUNS, Lecce NNSNN (neuestes Spiel zuerst). Das Modell erwartet 1,88 zu 0,46 Tore und sieht 71 % Heimsieg, 21 % Remis, 8 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
     "gruende": [
-     "Hull City: 3-5-0 zu Hause, 1,5 Tore pro Spiel",
-     "Leeds United: 2-3-3 auswärts, 7:8 Tore",
-     "Form der letzten 5: Hull City 10 Punkte, Leeds United 10 Punkte"
+     "Como: 6-1-0 zu Hause, 1,7 Tore pro Spiel",
+     "Lecce: 3-1-4 auswärts, 8:13 Tore",
+     "Modell erwartet 2,3 Tore (xG 1,88 : 0,46), Ligaschnitt 3,11"
     ],
     "sterne": 2
    },
    {
-    "id": "PL-9",
+    "id": "PL-2",
     "liga": "Premier League",
-    "anstoss": "2026-12-27T16:30:00Z",
-    "heim": "Manchester United",
-    "gast": "Nottingham Forest",
-    "tipp": "Über 2,5 Tore",
-    "markt": "o25",
-    "p": 79,
-    "quote": 1.61,
+    "anstoss": "2027-01-02T12:30:00Z",
+    "heim": "Brighton & Hove Albion",
+    "gast": "Manchester United",
+    "tipp": "Brighton & Hove Albion gewinnt",
+    "markt": "p1",
+    "p": 66,
+    "quote": 1.8,
     "quote_art": "markt",
-    "text": "Manchester United (20.) empfängt Nottingham Forest (13.). Form: Manchester United NNUSN, Nottingham Forest SUUUS (neuestes Spiel zuerst). Das Modell erwartet 2,21 zu 2,04 Tore und sieht 43 % Heimsieg, 20 % Remis, 37 % Auswärtssieg. United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
+    "text": "Brighton & Hove Albion (3.) empfängt Manchester United (15.). Form: Brighton & Hove Albion USSUS, Manchester United SSNNU (neuestes Spiel zuerst). Das Modell erwartet 2,60 zu 1,22 Tore und sieht 66 % Heimsieg, 18 % Remis, 16 % Auswärtssieg.",
     "gruende": [
-     "United ohne gemeldete Ausfälle. Forest ohne Chris Wood, McAtee, Domínguez (alle Oberschenkel) und Savona (Knie), Murillo gesperrt.",
-     "Manchester United: 2-2-3 zu Hause, 1,9 Tore pro Spiel",
-     "Nottingham Forest: 1-4-3 auswärts, 9:14 Tore"
+     "Brighton & Hove Albion: 6-1-1 zu Hause, 2,6 Tore pro Spiel",
+     "Manchester United: 0-3-6 auswärts, 8:19 Tore",
+     "Form der letzten 5: Brighton & Hove Albion 11 Punkte, Manchester United 7 Punkte"
     ],
-    "sterne": 4
+    "sterne": 3
    },
    {
-    "id": "PL-18",
+    "id": "PL-14",
     "liga": "Premier League",
-    "anstoss": "2026-12-30T19:30:00Z",
-    "heim": "Newcastle United",
-    "gast": "Nottingham Forest",
-    "tipp": "Nottingham Forest oder Remis (X2)",
+    "anstoss": "2027-01-05T19:30:00Z",
+    "heim": "Nottingham Forest",
+    "gast": "Hull City",
+    "tipp": "Hull City oder Remis (X2)",
     "markt": "x2",
-    "p": 61,
-    "quote": 1.72,
+    "p": 50,
+    "quote": 2.39,
     "quote_art": "markt",
-    "text": "Newcastle United (8.) empfängt Nottingham Forest (13.). Form: Newcastle United SSNSS, Nottingham Forest SUUUS (neuestes Spiel zuerst). Das Modell erwartet 1,59 zu 1,53 Tore und sieht 39 % Heimsieg, 25 % Remis, 36 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
+    "text": "Nottingham Forest (13.) empfängt Hull City (11.). Form: Nottingham Forest UNSUU, Hull City NUNSS (neuestes Spiel zuerst). Das Modell erwartet 1,30 zu 0,72 Tore und sieht 50 % Heimsieg, 30 % Remis, 20 % Auswärtssieg. Das Spiel ist offen, eine klare Richtung fehlt.",
     "gruende": [
-     "Newcastle United: 2-3-3 zu Hause, 1,2 Tore pro Spiel",
-     "Nottingham Forest: 1-4-3 auswärts, 9:14 Tore",
-     "Form der letzten 5: Newcastle United 12 Punkte, Nottingham Forest 9 Punkte"
+     "Nottingham Forest: 3-2-3 zu Hause, 1,0 Tore pro Spiel",
+     "Hull City: 3-1-4 auswärts, 10:10 Tore",
+     "Form der letzten 5: Nottingham Forest 6 Punkte, Hull City 7 Punkte"
     ],
-    "sterne": 2
+    "sterne": 1
    }
   ]
  },
- "hinweis": "Weihnachtsrunde nur in der Premier League: Arsenal ohne Saka, Chelsea ohne Reece James (und gegen Coventry ohne den gesperrten Colwill), Liverpool ohne Gravenberch und den gesperrten Araujo, van Dijk fraglich. Forest muss in Manchester ohne Chris Wood und Murillo antreten (Stand 25.12.2026)."
+ "hinweis": "Stand 1. Januar 2027: Real Madrid muss gegen Getafe wohl ohne Courtois antreten, Barcelona im Derby ohne Frenkie de Jong und den gesperrten Gerard Martín, Liverpool ohne Ekitike (dazu mehrere Fragezeichen, u. a. van Dijk). Bei Sassuolo fehlt Berardi gesperrt; die Super League und die Europacups pausieren."
 }

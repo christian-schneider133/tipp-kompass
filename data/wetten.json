@@ -20,6 +20,12 @@
    "stand": "2026-12-25",
    "veroeffentlicht": "2026-12-25T18:17:49Z",
    "wetten": 9
+  },
+  {
+   "nr": 4,
+   "stand": "2027-01-01",
+   "veroeffentlicht": "2027-01-01T18:17:52Z",
+   "wetten": 9
   }
  ],
  "wetten": [
@@ -985,7 +991,319 @@
    "gewinn": -20.0,
    "letzter_anstoss": "2026-12-30T19:30:00Z",
    "ausgewertet_am": "2026-12-27T22:38:04Z"
+  },
+  {
+   "nr": "R4-1",
+   "runde": 4,
+   "art": "top",
+   "titel": "Real Madrid – Getafe CF: Real Madrid gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.08,
+   "legs": [
+    {
+     "id": "LL-6",
+     "liga": "La Liga",
+     "anstoss": "2027-01-03T15:15:00Z",
+     "heim": "Real Madrid",
+     "gast": "Getafe CF",
+     "tipp": "Real Madrid gewinnt",
+     "markt": "p1",
+     "quote": 1.08,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-03T15:15:00Z"
+  },
+  {
+   "nr": "R4-2",
+   "runde": 4,
+   "art": "top",
+   "titel": "Inter Mailand – US Sassuolo: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.3,
+   "legs": [
+    {
+     "id": "SA-6",
+     "liga": "Serie A",
+     "anstoss": "2027-01-03T11:30:00Z",
+     "heim": "Inter Mailand",
+     "gast": "US Sassuolo",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.3,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-03T11:30:00Z"
+  },
+  {
+   "nr": "R4-3",
+   "runde": 4,
+   "art": "top",
+   "titel": "ES Troyes AC – Stade Rennais: Über 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.57,
+   "legs": [
+    {
+     "id": "L1-5",
+     "liga": "Ligue 1",
+     "anstoss": "2027-01-02T20:00:00Z",
+     "heim": "ES Troyes AC",
+     "gast": "Stade Rennais",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.57,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-02T20:00:00Z"
+  },
+  {
+   "nr": "R4-4",
+   "runde": 4,
+   "art": "top",
+   "titel": "Cagliari Calcio – FC Genua: Unter 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 1.51,
+   "legs": [
+    {
+     "id": "SA-1",
+     "liga": "Serie A",
+     "anstoss": "2027-01-02T11:30:00Z",
+     "heim": "Cagliari Calcio",
+     "gast": "FC Genua",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 1.51,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-02T11:30:00Z"
+  },
+  {
+   "nr": "R4-5",
+   "runde": 4,
+   "art": "top",
+   "titel": "Espanyol Barcelona – FC Barcelona: Barcelona gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.16,
+   "legs": [
+    {
+     "id": "LL-4",
+     "liga": "La Liga",
+     "anstoss": "2027-01-02T20:00:00Z",
+     "heim": "Espanyol Barcelona",
+     "gast": "FC Barcelona",
+     "tipp": "Barcelona gewinnt",
+     "markt": "p2",
+     "quote": 1.16,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-02T20:00:00Z"
+  },
+  {
+   "nr": "R4-6",
+   "runde": 4,
+   "art": "value",
+   "titel": "Como 1907 – US Lecce: Unter 2,5 Tore",
+   "einsatz": 20.0,
+   "quote": 2.61,
+   "legs": [
+    {
+     "id": "SA-7",
+     "liga": "Serie A",
+     "anstoss": "2027-01-03T14:00:00Z",
+     "heim": "Como 1907",
+     "gast": "US Lecce",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.61,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-03T14:00:00Z"
+  },
+  {
+   "nr": "R4-7",
+   "runde": 4,
+   "art": "value",
+   "titel": "Brighton & Hove Albion – Manchester United: Brighton & Hove Albion gewinnt",
+   "einsatz": 20.0,
+   "quote": 1.8,
+   "legs": [
+    {
+     "id": "PL-2",
+     "liga": "Premier League",
+     "anstoss": "2027-01-02T12:30:00Z",
+     "heim": "Brighton & Hove Albion",
+     "gast": "Manchester United",
+     "tipp": "Brighton & Hove Albion gewinnt",
+     "markt": "p1",
+     "quote": 1.8,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-02T12:30:00Z"
+  },
+  {
+   "nr": "R4-8",
+   "runde": 4,
+   "art": "kombi_top",
+   "titel": "Top-Kombi (5 Tipps)",
+   "einsatz": 20.0,
+   "quote": 3.86,
+   "legs": [
+    {
+     "id": "LL-6",
+     "liga": "La Liga",
+     "anstoss": "2027-01-03T15:15:00Z",
+     "heim": "Real Madrid",
+     "gast": "Getafe CF",
+     "tipp": "Real Madrid gewinnt",
+     "markt": "p1",
+     "quote": 1.08,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "SA-6",
+     "liga": "Serie A",
+     "anstoss": "2027-01-03T11:30:00Z",
+     "heim": "Inter Mailand",
+     "gast": "US Sassuolo",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.3,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "L1-5",
+     "liga": "Ligue 1",
+     "anstoss": "2027-01-02T20:00:00Z",
+     "heim": "ES Troyes AC",
+     "gast": "Stade Rennais",
+     "tipp": "Über 2,5 Tore",
+     "markt": "o25",
+     "quote": 1.57,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "SA-1",
+     "liga": "Serie A",
+     "anstoss": "2027-01-02T11:30:00Z",
+     "heim": "Cagliari Calcio",
+     "gast": "FC Genua",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 1.51,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "LL-4",
+     "liga": "La Liga",
+     "anstoss": "2027-01-02T20:00:00Z",
+     "heim": "Espanyol Barcelona",
+     "gast": "FC Barcelona",
+     "tipp": "Barcelona gewinnt",
+     "markt": "p2",
+     "quote": 1.16,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-03T15:15:00Z"
+  },
+  {
+   "nr": "R4-9",
+   "runde": 4,
+   "art": "kombi_value",
+   "titel": "Value-Kombi (3 Tipps)",
+   "einsatz": 20.0,
+   "quote": 11.23,
+   "legs": [
+    {
+     "id": "SA-7",
+     "liga": "Serie A",
+     "anstoss": "2027-01-03T14:00:00Z",
+     "heim": "Como 1907",
+     "gast": "US Lecce",
+     "tipp": "Unter 2,5 Tore",
+     "markt": "u25",
+     "quote": 2.61,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-2",
+     "liga": "Premier League",
+     "anstoss": "2027-01-02T12:30:00Z",
+     "heim": "Brighton & Hove Albion",
+     "gast": "Manchester United",
+     "tipp": "Brighton & Hove Albion gewinnt",
+     "markt": "p1",
+     "quote": 1.8,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    },
+    {
+     "id": "PL-14",
+     "liga": "Premier League",
+     "anstoss": "2027-01-05T19:30:00Z",
+     "heim": "Nottingham Forest",
+     "gast": "Hull City",
+     "tipp": "Hull City oder Remis (X2)",
+     "markt": "x2",
+     "quote": 2.39,
+     "quote_art": "markt",
+     "status": "offen",
+     "resultat": null
+    }
+   ],
+   "status": "offen",
+   "gewinn": null,
+   "letzter_anstoss": "2027-01-05T19:30:00Z"
   }
  ],
- "aktualisiert": "2026-12-31T22:37:52Z"
+ "aktualisiert": "2027-01-01T18:17:52Z"
 }
